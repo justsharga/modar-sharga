@@ -1,0 +1,13 @@
+{
+ "type": "StorgeBlock",
+ "name": "Item Box",
+ "description": "Stores Small amount of item. Use unloader to take the stored item.",
+ "health": 480,
+ "size": 2,
+ "category": "effect",
+ "itemCapacity": 500,
+ "requirements": [
+  "b03-durasteel/50",
+  "b06-hard-crystal/20"
+ ]
+}
