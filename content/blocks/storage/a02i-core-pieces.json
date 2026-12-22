@@ -1,0 +1,17 @@
+{
+  "type": "CoreBlock",
+  "name": "Core: Pieces",
+  "description": "An upgrade of the fragment core. Better armor and bigger storage."
+  "size": 5,
+  "health": 4500,
+  "armor": 4,
+  "itemCapacity": 10000,
+  "squareSprite": false,
+  "unitCapModifier": 8,
+  "category": "effect",
+  "requirements": [
+    "b03-durasteel/5000",
+    "b06-hard-crystal/3000",
+    "b08-mechanical-alloy/1500"
+  ]
+}
