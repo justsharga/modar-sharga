@@ -1,0 +1,18 @@
+{
+  "type": "CoreBlock",
+  "name": "Core: Contigent",
+  "description": "An upgrade of the pieces core. Heavily armored and able to store much larger amount of items.",
+  "size": 6,
+  "health": 5800,
+  "armor": 8,
+  "itemCapacity": 16000,
+  "unitCapModifier": 10,
+  "squareSprite": false,
+  "category": "effect",
+  "requirements": [
+    "b06-hard-crystal/8500",
+    "b08-mechanical-alloy/10000",
+    "b10-zaprezonite/8000",
+    "b11-rexonite/9500"
+  ]
+}
