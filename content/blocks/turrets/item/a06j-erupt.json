@@ -86,7 +86,7 @@
     "suffix": "-barrel",
     "progress": "recoil",
     "moveY": -1.5,
-    "mirro": false
+    "mirror": false
    },
    {
     "type": "RegionPart",
