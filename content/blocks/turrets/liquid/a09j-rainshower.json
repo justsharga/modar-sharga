@@ -1,0 +1,81 @@
+{
+ "type": "LiquidTurret",
+ "name": "Rainshower",
+ "description": "TO BE REWORKED",
+ "health": 1120,
+ "size": 4,
+ "category": "turret",
+ "rotateSpeed": 0,
+ "shootCone": 360,
+ "reload": 5,
+ "range": 240,
+ "outlineColor": "#000000",
+ "minWarmup": 0.9,
+ "shootWarmupSpeed": 0.1,
+ "shootY": 0,
+ "recoil": 0,
+ "ammoTypes": {
+  "water": {
+   "type": "BulletType",
+   "speed": 0,
+   "lifetime": 0,
+   "collides": false,
+   "despawnEffect": "none",
+   "hitEffect": "none",
+   "fragBullets": 8,
+   "fragVelocityMin": 1,
+   "fragBullet": {
+    "type": "LiquidBulletType",
+    "liquid": "water",
+    "orbSize": 6,
+    "speed": 4,
+    "lifetime": 60
+    "knockback": 2,
+    "despawnEffect": "hitLiquid",
+    "intervalBullets": 1,
+    "intervalRandomSpread": 0,
+    "bulletInterval": 10,
+    "intervalBullet": {
+     "type": "LiquidBulletType",
+     "liquid": "water",
+     "orbSize": 4,
+     "speed": 0.5,
+     "lifetime": 30,
+     "knockback": 2,
+     "despawnEffect": "hitLiquid"
+    }
+   }
+  }
+ },
+ "drawer": {
+  "type": "DrawTurret",
+  "basePrefix": "rainshower-",
+  "parts": [
+   {
+    "type": "RegionPart",
+    "suffix": "-top"
+   },
+   {
+    "type": "RegionPart",
+    "suffix": "-front",
+    "progress": "warmup",
+    "moveX": 5,
+    "moveY": 5,
+    "mirror": true
+   },
+   {
+    "type": "RegionPart",
+    "suffix": "-back",
+    "progress": "warmup",
+    "moveX": 5,
+    "moveY": -5,
+    "mirror": true
+   }
+  ]
+ },
+ "requirements": [
+  "b01-iron/380",
+  "b05-hexaria-glass/130",
+  "b11-rexonite/190"
+ ]
+}
