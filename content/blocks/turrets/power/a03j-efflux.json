@@ -1,0 +1,83 @@
+{
+ "type": "PowerTurret",
+ "name": "Efflux",
+ "description": "TO BE REWORKED",
+ "health": 875,
+ "size": 3,
+ "category": "turret",
+ "accurateDelay": false,
+ "reload": 480,
+ "outlineColor": "#000000",
+ "range": 400,
+ "shootCone": 3,
+ "shootWarmupSpeed": 0.05,
+ "minWarmupSpeed": 0.9,
+ "recoil": 4,
+ "shake": 3,
+ "shootSound": "railgun",
+ "shootType": {
+  "spawnBullets": [
+   {
+    "type": "BasicBulletType",
+    "sprite": "large-orb",
+    "shrinkX": 0,
+    "shrinkY": 0,
+    "width": 10,
+    "height": 10,
+    "speed": 2,
+    "lifetime": 200,
+    "damage": 140,
+    "BuildingDamageMultiplier": 0.2,
+    "frontColor": "#ffffff",
+    "backColor": "#ff6e51",
+    "trailColor": "#ff6e51",
+    "trailEffect": "missileTrail",
+    "trailInterval": 4,
+    "trailWidth": 2,
+    "trailLength": 12,
+    "fragBullets": 10
+    "fragBullet": {
+     "type": "BasicBulletType",
+     "width": 4,
+     "height": 6,
+     "lifetime": 2,
+     "damage": 12,
+     "pierce": true,
+     "frontColor": "#ffffff",
+     "backColor": "#ff6e51",
+     "trailColor": "#ff6e51",
+     "trailEffect": "missileTrail",
+     "trailInterval": 3,
+     "trailWidth": 1.6
+     "trailLength": 5,
+     "homingPower": 0.2,
+     "buildingDamageMultiplier": 0.2
+    }
+   }
+  ]
+ },
+ "consumes": {
+  "power": 4
+ },
+ "drawer": {
+  "type": "DrawTurret",
+  "basePrefix": "efflux-",
+  "parts": [
+   {
+    "type": "RegionPart",
+    "suffix": "-front",
+    "progress": "warmup",
+    "heatProgress": "warmup",
+    "color": "#989aa4",
+    "heatColor": "#ff6e51",
+    "mirror": false,
+    "under": false
+   }
+  ]
+ },
+ "requirements": [
+  "b01-iron/180",
+  "b03-durasteel/45",
+  "b06-hard-crystal/70"
+ ]
+}
